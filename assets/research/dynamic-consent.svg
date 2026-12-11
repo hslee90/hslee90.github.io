@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" role="img" aria-labelledby="title desc">
+  <title id="title">Dynamic consent changing with context</title>
+  <desc id="desc">Continuous sensing, contextual changes, consent review, and adaptive data collection form an ongoing cycle.</desc>
+  <defs>
+    <style>
+      .ui { font-family: "Libre Franklin", Arial, sans-serif; fill: #20252b; }
+      .label { font-size: 17px; font-weight: 600; }
+      .small { font-size: 14px; letter-spacing: 1.2px; }
+      .caption { font-size: 16px; fill: #667078; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#c86435"/>
+    </marker>
+  </defs>
+
+  <g transform="translate(105 -2) scale(0.84)">
+    <path d="M174 50 C286 2 420 22 493 103" fill="none" stroke="#c86435" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M520 132 C564 218 500 294 414 318" fill="none" stroke="#c86435" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M368 326 C246 359 123 312 92 219" fill="none" stroke="#c86435" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M86 179 C72 114 101 75 145 57" fill="none" stroke="#c86435" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <g transform="translate(75 18)">
+      <circle cx="60" cy="40" r="40" fill="#ffffff" stroke="#20252b" stroke-width="1.8"/>
+      <path d="M37 45 C45 25 52 59 60 36 C68 15 76 58 84 31" fill="none" stroke="#c86435" stroke-width="3"/>
+      <text x="60" y="104" text-anchor="middle" class="ui small">CONTINUOUS</text>
+      <text x="60" y="122" text-anchor="middle" class="ui small">SENSING</text>
+    </g>
+
+    <g transform="translate(455 75)">
+      <circle cx="60" cy="40" r="40" fill="#ffffff" stroke="#20252b" stroke-width="1.8"/>
+      <circle cx="47" cy="31" r="8" fill="#c86435"/>
+      <path d="M37 57 L47 42 L57 54 L70 27 L84 57 Z" fill="none" stroke="#c86435" stroke-width="2.5"/>
+      <text x="60" y="104" text-anchor="middle" class="ui small">CONTEXT</text>
+      <text x="60" y="122" text-anchor="middle" class="ui small">CHANGES</text>
+    </g>
+
+    <g transform="translate(338 256)">
+      <circle cx="60" cy="40" r="40" fill="#c86435"/>
+      <path d="M39 42 L52 55 L81 25" fill="none" stroke="#ffffff" stroke-width="3"/>
+      <text x="60" y="104" text-anchor="middle" class="ui small">REVIEW OR UPDATE</text>
+      <text x="60" y="122" text-anchor="middle" class="ui small">OR REVOKE</text>
+    </g>
+
+    <g transform="translate(12 221)">
+      <circle cx="60" cy="40" r="40" fill="#ffffff" stroke="#20252b" stroke-width="1.8"/>
+      <path d="M35 31 H84 M35 44 H67 M35 57 H75" stroke="#c86435" stroke-width="3"/>
+      <text x="60" y="104" text-anchor="middle" class="ui small">COLLECTION</text>
+      <text x="60" y="122" text-anchor="middle" class="ui small">ADAPTS</text>
+    </g>
+
+    <circle cx="292" cy="171" r="82" fill="#c86435" fill-opacity="0.1" stroke="#c86435" stroke-width="2.5"/>
+    <text x="292" y="151" text-anchor="middle" class="ui small" fill="#c86435">MY CONSENT</text>
+    <text x="292" y="175" text-anchor="middle" class="ui" font-size="15" font-weight="600">DATA AND PURPOSE</text>
+    <text x="292" y="198" text-anchor="middle" class="ui" font-size="15" font-weight="600">CONTEXT AND TIME</text>
+  </g>
+
+  <text x="360" y="366" text-anchor="middle" class="ui caption">Consent should evolve as data practices, contexts, and preferences change.</text>
+</svg>

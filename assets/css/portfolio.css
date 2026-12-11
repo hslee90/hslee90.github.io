@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500;6..72,600&display=swap');
 :root {
   --ink: #20252b;
   --muted: #68717b;
@@ -15,6 +16,8 @@ html {
 
 body {
   color: var(--ink);
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 400;
 }
 
 .site-nav {
@@ -22,9 +25,9 @@ body {
   border-bottom: 1px solid var(--line);
   display: flex;
   justify-content: space-between;
-  margin: 0 auto 3.5rem;
+  margin: 0 auto 2.6rem;
   max-width: var(--content-width);
-  padding: 1.25rem 1.5rem;
+  padding: 1rem 1.5rem;
 }
 
 .site-nav a {
@@ -40,26 +43,26 @@ body {
 }
 
 .site-name {
-  font-size: .82rem;
-  font-weight: 750;
-  letter-spacing: .14em;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
 }
 
 .site-nav-links {
   display: flex;
   flex-wrap: wrap;
-  gap: .55rem 1.5rem;
+  gap: 0.55rem 1.35rem;
 }
 
 .site-nav-links a {
-  font-size: .92rem;
+  font-size: 0.88rem;
 }
 
 .page-wrapper {
   align-items: flex-start;
   display: grid;
-  gap: clamp(2.5rem, 6vw, 6rem);
-  grid-template-columns: minmax(190px, 245px) minmax(0, 1fr);
+  gap: clamp(2.75rem, 5vw, 4.75rem);
+  grid-template-columns: minmax(180px, 215px) minmax(0, 1fr);
   margin: 0 auto;
   max-width: var(--content-width);
   padding: 0 1.5rem 5rem;
@@ -72,6 +75,7 @@ body {
 
 .profile-img {
   aspect-ratio: 4 / 5;
+  border-radius: 6px;
   display: block;
   height: auto;
   object-fit: cover;
@@ -79,42 +83,62 @@ body {
 }
 
 .profile-info h1 {
-  font-size: 1.55rem;
-  margin: 1.15rem 0 .35rem;
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin: 1rem 0 0.35rem;
 }
 
 .profile-info p {
+  font-size: 0.91rem;
   line-height: 1.45;
   margin: 0;
 }
 
 .profile-info .profile-affiliation {
   color: var(--muted);
-  font-size: .86rem;
-  margin-top: .55rem;
+  font-size: 0.78rem;
+  margin-top: 0.45rem;
 }
 
 .icon-links {
   align-items: center;
   display: flex;
-  gap: 1rem;
-  margin-top: 1rem;
+  gap: 0.9rem;
+  margin-top: 0.9rem;
 }
 
 .icon-links a {
+  align-items: center;
   color: var(--ink);
+  display: inline-flex;
+  height: 30px;
+  justify-content: center;
+  line-height: 1;
   text-decoration: none;
+  width: 30px;
+}
+
+.icon-links i {
+  display: block;
+  font-size: 1.18rem;
+  line-height: 1;
 }
 
 .cv-box {
+  align-items: center;
   border: 1px solid currentColor;
   border-radius: 2px;
-  display: inline-block;
-  font-size: .65rem;
-  font-weight: 750;
-  letter-spacing: .05em;
+  box-sizing: border-box;
+  display: inline-flex;
+  font-size: 0.6rem;
+  font-weight: 600;
+  height: 27px;
+  justify-content: center;
+  letter-spacing: 0.05em;
   line-height: 1;
-  padding: .26rem .28rem .2rem;
+  padding: 0;
+  vertical-align: middle;
+  width: 27px;
 }
 
 .main-content {
@@ -123,42 +147,56 @@ body {
 
 .main-content a {
   color: var(--accent);
-  text-underline-offset: .18em;
+  text-underline-offset: 0.18em;
 }
 
 .eyebrow {
   color: var(--accent);
-  font-size: .73rem;
-  font-weight: 750;
-  letter-spacing: .12em;
-  margin: 0 0 .85rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  margin: 0 0 0.8rem;
 }
 
 .hero-title,
 .page-title {
-  font-size: clamp(2.15rem, 5vw, 4.2rem);
-  letter-spacing: -.045em;
-  line-height: 1.02;
-  margin: 0 0 1.7rem;
-  max-width: 880px;
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 300;
+  letter-spacing: -0.025em;
+  max-width: 800px;
+}
+
+.hero-title {
+  font-size: clamp(2.35rem, 4vw, 3.4rem);
+  line-height: 1.04;
+  margin: 0 0 1.4rem;
+  max-width: 780px;
 }
 
 .page-title {
-  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  line-height: 1.08;
+  margin: 0 0 1.7rem;
 }
 
 .hero-copy,
 .page-intro {
-  font-size: clamp(1.08rem, 2vw, 1.28rem);
+  font-size: 1.06rem;
   line-height: 1.65;
-  max-width: 800px;
+  max-width: 760px;
+}
+
+.home-page .main-content > p {
+  font-size: 1.04rem;
+  line-height: 1.7;
 }
 
 .main-content > p,
 .about-bio p,
 .research-area p,
 .course-card p {
-  line-height: 1.7;
+  font-size: 0.96rem;
+  line-height: 1.68;
 }
 
 .page-actions {
@@ -166,7 +204,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem 1.35rem;
-  margin: 2rem 0 4.5rem;
+  margin: 1.7rem 0 4rem;
 }
 
 .button-link {
@@ -174,14 +212,14 @@ body {
   border-radius: 2px;
   color: white !important;
   display: inline-block;
-  font-size: .92rem;
-  padding: .78rem 1rem;
+  font-size: 0.86rem;
+  padding: 0.78rem 1rem;
   text-decoration: none;
 }
 
 .text-link {
-  font-size: .92rem;
-  font-weight: 650;
+  font-size: 0.86rem;
+  font-weight: 500;
   text-decoration: none;
 }
 
@@ -200,12 +238,14 @@ body {
 
 .section-heading-row h2,
 .home-section > h2 {
+  font-family: "Newsreader", Georgia, serif;
   font-size: 1.4rem;
+  font-weight: 500;
   margin: 0;
 }
 
 .section-heading-row > a {
-  font-size: .86rem;
+  font-size: 0.86rem;
 }
 
 .news-list {
@@ -226,14 +266,43 @@ body {
 
 .news-item time {
   color: var(--muted);
-  font-size: .82rem;
+  font-size: 0.82rem;
   font-variant-numeric: tabular-nums;
-  padding-top: .18rem;
+  padding-top: 0.18rem;
 }
 
 .news-item p {
   line-height: 1.55;
   margin: 0;
+}
+
+.news-archive {
+  border-top: 1px solid var(--line);
+  padding: 1rem 0;
+}
+
+.news-archive:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.news-archive summary {
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  list-style-position: outside;
+}
+
+.news-archive summary:hover {
+  color: #173f3a;
+}
+
+.news-archive[open] summary {
+  margin-bottom: 1rem;
+}
+
+.news-archive .news-list {
+  padding-left: 1rem;
 }
 
 .selected-publications {
@@ -248,21 +317,23 @@ body {
 }
 
 .publication-card h3 {
+  font-family: "Newsreader", Georgia, serif;
   font-size: 1.04rem;
+  font-weight: 500;
   line-height: 1.4;
-  margin: .75rem 0;
+  margin: 0.75rem 0;
 }
 
 .publication-card p {
   color: var(--muted);
-  font-size: .86rem;
+  font-size: 0.86rem;
   line-height: 1.55;
 }
 
 .publication-card > a,
 .publication-item > a {
-  font-size: .82rem;
-  font-weight: 700;
+  font-size: 0.82rem;
+  font-weight: 600;
   text-decoration: none;
 }
 
@@ -271,10 +342,10 @@ body {
   border-radius: 999px;
   color: var(--accent);
   display: inline-block;
-  font-size: .68rem;
-  font-weight: 750;
-  letter-spacing: .04em;
-  padding: .25rem .55rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.25rem 0.55rem;
   text-transform: uppercase;
 }
 
@@ -290,25 +361,27 @@ body {
 
 .area-number {
   color: var(--accent);
-  font-size: .75rem;
-  font-weight: 750;
-  margin: .3rem 0 0 !important;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin: 0.3rem 0 0 !important;
 }
 
 .research-area h2,
 .publication-section-heading h2 {
+  font-family: "Newsreader", Georgia, serif;
   font-size: clamp(1.45rem, 3vw, 2rem);
-  margin: 0 0 .85rem;
+  font-weight: 500;
+  margin: 0 0 0.85rem;
 }
 
 .research-question {
   font-size: 1.08rem;
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .topic-list {
   display: grid;
-  gap: .45rem;
+  gap: 0.45rem;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin: 1.25rem 0 0;
   padding-left: 1.1rem;
@@ -320,13 +393,13 @@ body {
 
 .related-work {
   color: var(--muted);
-  font-size: .9rem;
+  font-size: 0.9rem;
 }
 
 .section-jump {
   display: flex;
   flex-wrap: wrap;
-  gap: .65rem;
+  gap: 0.65rem;
   margin: 2rem 0 4rem;
 }
 
@@ -334,8 +407,8 @@ body {
   border: 1px solid var(--line);
   border-radius: 999px;
   color: var(--ink);
-  font-size: .82rem;
-  padding: .5rem .8rem;
+  font-size: 0.82rem;
+  padding: 0.5rem 0.8rem;
   text-decoration: none;
 }
 
@@ -348,7 +421,7 @@ body {
 }
 
 .publication-section-heading {
-  margin-bottom: .5rem;
+  margin-bottom: 0.5rem;
 }
 
 .publication-section-heading p {
@@ -363,22 +436,24 @@ body {
 }
 
 .publication-item h3 {
+  font-family: "Newsreader", Georgia, serif;
   font-size: 1.08rem;
+  font-weight: 500;
   line-height: 1.45;
-  margin: .7rem 0 .55rem;
+  margin: 0.7rem 0 0.55rem;
 }
 
 .publication-authors,
 .publication-venue {
   color: var(--muted);
-  font-size: .87rem;
+  font-size: 0.87rem;
   line-height: 1.55;
-  margin: .2rem 0;
+  margin: 0.2rem 0;
 }
 
 .publication-venue {
   font-style: italic;
-  margin-bottom: .65rem;
+  margin-bottom: 0.65rem;
 }
 
 .course-card {
@@ -390,19 +465,21 @@ body {
 .course-meta {
   color: var(--muted);
   display: flex;
-  font-size: .8rem;
+  font-size: 0.8rem;
   justify-content: space-between;
 }
 
 .course-card h2 {
+  font-family: "Newsreader", Georgia, serif;
   font-size: clamp(1.35rem, 3vw, 2rem);
-  margin: 1rem 0 .25rem;
+  font-weight: 500;
+  margin: 1rem 0 0.25rem;
 }
 
 .course-role {
   color: var(--accent);
-  font-size: .82rem;
-  font-weight: 700;
+  font-size: 0.82rem;
+  font-weight: 600;
   text-transform: uppercase;
 }
 
@@ -411,18 +488,109 @@ body {
   max-width: 790px;
 }
 
-.news-archive {
-  border-top: 1px solid var(--line);
-  padding: 1.1rem 0;
+.inner-page {
+  display: block;
+  max-width: 920px;
 }
 
-.news-archive summary {
-  cursor: pointer;
-  font-weight: 700;
+.inner-page .main-content {
+  max-width: none;
+  width: 100%;
 }
 
-.news-archive[open] summary {
-  margin-bottom: .5rem;
+.featured-publications .section-heading {
+  align-items: baseline;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.featured-publication-list {
+  border-top: 1px solid #d9dedc;
+}
+
+.featured-publication {
+  align-items: center;
+  border-bottom: 1px solid #d9dedc;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: minmax(190px, 230px) minmax(0, 1fr);
+  padding: 1.5rem 0;
+}
+
+.publication-image {
+  aspect-ratio: 3 / 2;
+  background: #f5f5f2;
+  border: 1px solid #d9dedc;
+  border-radius: 6px;
+  display: block;
+  overflow: hidden;
+}
+
+.publication-image img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 180ms ease;
+  width: 100%;
+}
+
+.publication-image:hover img {
+  transform: scale(1.025);
+}
+
+.publication-copy {
+  min-width: 0;
+}
+
+.publication-venue {
+  color: #246158;
+  font-size: 0.78rem;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.4rem;
+  text-transform: uppercase;
+}
+
+.publication-copy h3 {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.18;
+  margin: 0 0 0.55rem;
+}
+
+.publication-copy h3 a {
+  color: #1f2528;
+  text-decoration: none;
+}
+
+.publication-copy h3 a:hover {
+  color: #246158;
+}
+
+.publication-authors {
+  color: #626b70;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin: 0 0 0.7rem;
+}
+
+.publication-pdf {
+  color: #246158;
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.publication-pdf:hover {
+  text-decoration: underline;
+}
+
+strong,
+b {
+  font-weight: 600;
 }
 
 @media (max-width: 820px) {
@@ -437,12 +605,40 @@ body {
 
   .page-wrapper {
     gap: 2.5rem;
-    grid-template-columns: 145px minmax(0, 1fr);
+    grid-template-columns: 150px minmax(0, 1fr);
   }
 
   .selected-publications,
   .topic-list {
     grid-template-columns: 1fr;
+  }
+
+  .hero-title {
+    font-size: clamp(2.15rem, 5vw, 2.8rem);
+  }
+}
+
+@media (max-width: 720px) {
+  .featured-publications .section-heading {
+    display: block;
+  }
+
+  .featured-publications .section-heading .text-link {
+    display: inline-block;
+    margin-top: 0.35rem;
+  }
+
+  .featured-publication {
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+
+  .publication-image {
+    max-width: 440px;
+  }
+
+  .publication-copy h3 {
+    font-size: 1.25rem;
   }
 }
 
@@ -453,7 +649,7 @@ body {
   }
 
   .site-nav-links {
-    gap: .7rem 1rem;
+    gap: 0.7rem 1rem;
     justify-content: flex-start;
     margin-top: 1rem;
   }
@@ -486,13 +682,2177 @@ body {
   }
 
   .news-item {
-    gap: .35rem;
+    gap: 0.35rem;
     grid-template-columns: 1fr;
   }
 
   .research-area,
   .publication-section-heading {
-    gap: .35rem;
+    gap: 0.35rem;
     grid-template-columns: 1fr;
   }
+}
+
+/* =========================================
+   Libre Franklin body + Newsreader display
+   ========================================= */
+
+/* General text and interface */
+body,
+button,
+input,
+textarea,
+select,
+.site-name,
+.site-brand,
+.site-nav,
+.site-nav-links,
+.profile-info,
+.eyebrow,
+.main-content,
+.news-item,
+.news-archive,
+.publication-card,
+.publication-item,
+.publication-authors,
+.publication-venue,
+.publication-pdf,
+.button-link,
+.button,
+.btn,
+.text-link,
+.section-jump,
+.course-meta,
+.course-role,
+.area-number,
+.venue-badge,
+.topic-list,
+.related-work {
+  font-family: "Libre Franklin", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+/* Large display headings */
+.hero-title,
+.page-title,
+.profile-info h1,
+.section-heading,
+.section-heading-row h2,
+.home-section > h2,
+.research-area h2,
+.publication-section-heading h2,
+.course-card h2,
+.publication-card h3,
+.publication-copy h3,
+.publication-item h3 {
+  font-family: "Newsreader", Georgia, serif;
+}
+
+/* Preserve the heading you like */
+.hero-title,
+.page-title {
+  font-weight: 300;
+  letter-spacing: -0.025em;
+}
+
+/* Other display headings */
+.profile-info h1,
+.section-heading,
+.section-heading-row h2,
+.home-section > h2,
+.research-area h2,
+.publication-section-heading h2,
+.course-card h2,
+.publication-card h3,
+.publication-copy h3,
+.publication-item h3 {
+  font-weight: 500;
+}
+
+/* Body copy */
+.home-page .main-content > p,
+.page-intro,
+.about-bio p,
+.research-area p,
+.course-card p,
+.news-item p {
+  font-family: "Libre Franklin", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  font-weight: 400;
+}
+
+/* Preserve icon fonts */
+.icon-links i,
+.fa,
+.fas,
+.far,
+.fab,
+.fa-solid,
+.fa-regular,
+.fa-brands {
+  font-family: var(--fa-style-family, "Font Awesome 6 Free");
+}
+/* =========================================
+   Research agenda — topic layout and graphics
+   ========================================= */
+
+.research-header {
+  max-width: 820px;
+  margin-bottom: 5rem;
+}
+
+.research-introduction {
+  max-width: 800px;
+}
+
+.research-introduction p {
+  margin: 0 0 1.15rem;
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+
+/* Research topic sections */
+
+.research-topic {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(290px, 0.85fr);
+  gap: clamp(2.5rem, 6vw, 5rem);
+  align-items: center;
+  margin-top: 0;
+  padding: 4.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.research-topic-reversed .topic-copy {
+  order: 2;
+}
+
+.research-topic-reversed .topic-graphic {
+  order: 1;
+}
+
+.research-topic .area-number {
+  margin: 0 0 1rem !important;
+  color: var(--accent);
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.04em;
+}
+
+.topic-copy h2 {
+  margin: 0 0 1rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.8rem, 3vw, 2.45rem);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.topic-copy .research-question {
+  margin: 0 0 1.2rem;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.topic-copy > p:not(.area-number):not(.research-question) {
+  font-size: 0.96rem;
+  line-height: 1.72;
+}
+
+.topic-copy .related-work,
+.topic-copy .emerging-direction {
+  margin-top: 1.4rem;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--muted);
+  font-size: 0.86rem !important;
+  line-height: 1.6 !important;
+}
+
+
+/* Shared graphic container */
+
+.topic-graphic {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(36, 90, 82, 0.09),
+      rgba(36, 90, 82, 0.015)
+    );
+}
+
+.graphic-label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--accent);
+  font-size: 0.61rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+
+/* Topic 01: risk understanding graphic */
+
+.risk-graphic {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.risk-stage {
+  padding: 1rem 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+}
+
+.risk-stage.graphic-highlight {
+  border-color: rgba(36, 90, 82, 0.55);
+  border-left: 4px solid var(--accent);
+  background: var(--accent-soft);
+}
+
+.risk-stage strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.risk-stage small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+/* Replace the awkward horizontal arrow with a vertical connector */
+
+.risk-graphic .graphic-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.15rem;
+  color: transparent;
+  font-size: 0;
+}
+
+.risk-graphic .graphic-arrow::after {
+  content: "↓";
+  color: var(--accent);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+
+/* Topic 02: shared-data graphic */
+
+.shared-data-graphic {
+  display: flex;
+  min-height: 320px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.shared-circles {
+  position: relative;
+  width: 280px;
+  max-width: 100%;
+  height: 185px;
+}
+
+.shared-person {
+  position: absolute;
+  top: 12px;
+  display: flex;
+  width: 158px;
+  height: 158px;
+  align-items: center;
+  border: 1px solid rgba(36, 90, 82, 0.5);
+  border-radius: 50%;
+  background: rgba(231, 240, 238, 0.72);
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.shared-person-a {
+  left: 0;
+  justify-content: flex-start;
+}
+
+.shared-person-a span {
+  margin-left: 1.6rem;
+}
+
+.shared-person-b {
+  right: 0;
+  justify-content: flex-end;
+}
+
+.shared-person-b span {
+  margin-right: 1.6rem;
+}
+
+.shared-center {
+  position: absolute;
+  top: 46px;
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  width: 92px;
+  height: 92px;
+  transform: translateX(-50%);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  text-align: center;
+}
+
+.shared-center strong {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.shared-center span {
+  margin-top: 0.12rem;
+  font-size: 0.68rem;
+}
+
+.shared-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  justify-content: center;
+  margin-top: 0.75rem;
+}
+
+.shared-controls span {
+  padding: 0.4rem 0.65rem;
+  border: 1px solid rgba(36, 90, 82, 0.3);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+
+/* Topic 03: intent–authority–action graphic */
+
+.authority-graphic {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.authority-stage {
+  padding: 1rem 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+}
+
+.authority-stage strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.authority-stage small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.authority-gap {
+  display: flex;
+  min-height: 2.1rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.authority-gap span {
+  padding: 0.18rem 0.4rem;
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--accent);
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.authority-gap div {
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+}
+
+.authority-gap div::after {
+  content: "↓";
+  color: var(--accent);
+  font-size: 0.95rem;
+  line-height: 1.15;
+}
+
+
+/* Ongoing projects */
+
+.ongoing-projects {
+  margin-top: 1rem;
+  padding-top: 4.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.ongoing-heading {
+  max-width: 720px;
+  margin-bottom: 2rem;
+}
+
+.ongoing-heading h2 {
+  margin: 0 0 0.8rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.ongoing-heading > p:last-child {
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.ongoing-project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--line);
+  background: var(--line);
+}
+
+.ongoing-project-card {
+  min-width: 0;
+  padding: 1.45rem;
+  background: var(--paper);
+}
+
+.project-status {
+  margin: 0 0 1rem;
+  color: var(--accent);
+  font-size: 0.61rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.09em;
+}
+
+.ongoing-project-card h3 {
+  margin: 0 0 0.8rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.ongoing-project-card > p:not(.project-status) {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.65;
+}
+
+.ongoing-project-card ul {
+  margin: 1rem 0 0;
+  padding-left: 1rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+  .research-header {
+    margin-bottom: 3.5rem;
+  }
+
+  .research-topic {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 3.5rem 0;
+  }
+
+  .research-topic-reversed .topic-copy,
+  .research-topic-reversed .topic-graphic {
+    order: initial;
+  }
+
+  .research-topic-reversed .topic-copy {
+    order: 1;
+  }
+
+  .research-topic-reversed .topic-graphic {
+    order: 2;
+  }
+
+  .ongoing-project-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .topic-graphic {
+    padding: 1rem;
+  }
+
+  .shared-circles {
+    width: 240px;
+    height: 165px;
+  }
+
+  .shared-person {
+    width: 138px;
+    height: 138px;
+  }
+
+  .shared-person-a span {
+    margin-left: 1rem;
+  }
+
+  .shared-person-b span {
+    margin-right: 1rem;
+  }
+
+  .shared-center {
+    top: 38px;
+    width: 82px;
+    height: 82px;
+  }
+}
+/* =========================================
+   Four-area research agenda
+   ========================================= */
+
+.agenda-header {
+  max-width: 820px;
+  margin-bottom: 4.5rem;
+}
+
+.agenda-lede {
+  max-width: 760px;
+  margin: -0.45rem 0 1.8rem;
+  color: var(--accent);
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.agenda-intro {
+  max-width: 790px;
+}
+
+.agenda-intro p {
+  margin: 0 0 1.05rem;
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
+
+
+/* 2 × 2 research map */
+
+.agenda-map {
+  margin: 0 0 5rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.agenda-map-heading {
+  padding: clamp(1.5rem, 4vw, 2.2rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.agenda-map-label {
+  margin: 0 0 0.7rem;
+  color: var(--accent);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.agenda-map-heading h2 {
+  margin: 0 0 0.6rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.75rem, 3vw, 2.45rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.agenda-map-heading > p:last-child {
+  max-width: 670px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.agenda-map-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+}
+
+.agenda-map-card {
+  display: flex;
+  min-height: 245px;
+  flex-direction: column;
+  padding: clamp(1.4rem, 3vw, 1.9rem);
+  background: var(--paper);
+  color: var(--ink) !important;
+  text-decoration: none;
+  transition:
+    background-color 160ms ease,
+    transform 160ms ease;
+}
+
+.agenda-map-card:hover,
+.agenda-map-card:focus {
+  background: var(--accent-soft);
+  color: var(--ink) !important;
+}
+
+.agenda-map-number {
+  display: block;
+  margin-bottom: 1.4rem;
+  color: var(--accent);
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.agenda-map-card h3 {
+  max-width: 340px;
+  margin: 0 0 0.75rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.agenda-map-card > p {
+  max-width: 360px;
+  margin: 0 0 1.25rem;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.55;
+}
+
+.agenda-map-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: auto;
+}
+
+.agenda-map-tags span {
+  padding: 0.3rem 0.5rem;
+  border: 1px solid rgba(36, 90, 82, 0.25);
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+.agenda-methods {
+  padding: 1.25rem clamp(1.5rem, 4vw, 2.2rem);
+  border-top: 1px solid var(--line);
+  background: var(--soft);
+}
+
+.agenda-methods > p {
+  margin: 0 0 0.65rem;
+  color: var(--accent);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.agenda-methods > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1.4rem;
+}
+
+.agenda-methods span {
+  color: var(--muted);
+  font-size: 0.77rem;
+}
+
+
+/* Detailed research areas */
+
+.agenda-detail {
+  display: grid;
+  grid-template-columns: 70px minmax(0, 1fr);
+  gap: 1.5rem;
+  scroll-margin-top: 2rem;
+  padding: 4rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.agenda-detail-number {
+  color: var(--accent);
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 2.15rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.agenda-detail-copy {
+  max-width: 760px;
+}
+
+.agenda-detail-copy h2 {
+  margin: 0 0 1rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.85rem, 3.5vw, 2.55rem);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.agenda-question {
+  margin: 0 0 1.35rem;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.agenda-detail-copy > p:not(.agenda-question) {
+  font-size: 0.95rem;
+  line-height: 1.72;
+}
+
+.agenda-related-work,
+.agenda-current-note {
+  margin-top: 1.35rem;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--muted);
+  font-size: 0.84rem !important;
+  line-height: 1.6 !important;
+}
+
+
+/* Ongoing projects */
+
+.agenda-projects {
+  margin-top: 1rem;
+  padding-top: 4.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.agenda-projects-heading {
+  max-width: 720px;
+  margin-bottom: 2rem;
+}
+
+.agenda-projects-heading h2 {
+  margin: 0 0 0.7rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.agenda-projects-heading > p:last-child {
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.agenda-project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--line);
+  background: var(--line);
+}
+
+.agenda-project-card {
+  min-width: 0;
+  padding: clamp(1.35rem, 3vw, 1.8rem);
+  background: var(--paper);
+}
+
+.agenda-project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  justify-content: space-between;
+  margin-bottom: 1.15rem;
+}
+
+.agenda-project-intersection,
+.agenda-project-status {
+  font-size: 0.61rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.agenda-project-intersection {
+  color: var(--accent);
+}
+
+.agenda-project-status {
+  color: var(--muted);
+}
+
+.agenda-project-card h3 {
+  margin: 0 0 0.8rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.3rem, 2.5vw, 1.65rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.agenda-project-card > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 700px) {
+  .agenda-header {
+    margin-bottom: 3.5rem;
+  }
+
+  .agenda-map-grid,
+  .agenda-project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .agenda-map-card {
+    min-height: 0;
+  }
+
+  .agenda-detail {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+    padding: 3.2rem 0;
+  }
+
+  .agenda-detail-number {
+    font-size: 1.65rem;
+  }
+}
+
+/* =========================================
+   Recent interests and ongoing AI work
+   ========================================= */
+
+.recent-ai-work {
+  margin-top: 1rem;
+  padding-top: 4.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.recent-ai-heading {
+  max-width: 760px;
+  margin-bottom: 2.2rem;
+}
+
+.recent-ai-heading h2 {
+  margin: 0 0 0.75rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.recent-ai-heading > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.65;
+}
+
+.recent-work-list {
+  border-bottom: 1px solid var(--line);
+}
+
+.recent-work-item {
+  display: grid;
+  grid-template-columns: 125px minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding: 1.8rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.recent-work-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.recent-work-number {
+  color: var(--accent);
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.recent-work-status {
+  color: var(--muted);
+  font-size: 0.58rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.1em;
+}
+
+.recent-work-copy h3 {
+  margin: 0 0 0.65rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.recent-work-copy p {
+  max-width: 680px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.68;
+}
+
+@media (max-width: 620px) {
+  .recent-work-item {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .recent-work-meta {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+}
+
+/* =========================================
+   Related publications in research areas
+   ========================================= */
+
+.agenda-publications {
+  margin-top: 1.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.agenda-publications-label {
+  margin: 0 0 0.35rem !important;
+  color: var(--accent);
+  font-size: 0.62rem !important;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.agenda-publications ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agenda-publications li {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.agenda-publications li:last-child {
+  border-bottom: 0;
+}
+
+.agenda-publications a {
+  display: block;
+  color: var(--ink);
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.agenda-publications a:hover,
+.agenda-publications a:focus {
+  color: var(--accent);
+}
+
+.agenda-publications li > span {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+.research-concept {
+  margin: 2rem 0 2.4rem;
+}
+
+.research-concept img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* =========================================================
+   Current research
+   ========================================================= */
+
+.current-research {
+  margin: 5rem 0;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.current-research-header {
+  max-width: 790px;
+  margin-bottom: 2.8rem;
+}
+
+.current-research-header h2 {
+  margin: 0 0 0.9rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.current-research-intro {
+  max-width: 760px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+
+/* Project list */
+
+.current-research-list {
+  border-bottom: 1px solid var(--line);
+}
+
+.current-research-project {
+  display: grid;
+  grid-template-columns: 175px minmax(0, 1fr);
+  gap: 2rem;
+  padding: 2.3rem 0 2.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.current-project-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding-top: 0.2rem;
+}
+
+.current-project-domain {
+  color: var(--accent);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.45;
+}
+
+.current-project-status {
+  color: var(--muted);
+  font-size: 0.6rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+
+.current-project-body {
+  min-width: 0;
+}
+
+.current-project-body h3 {
+  max-width: 780px;
+  margin: 0 0 0.8rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.45rem, 2.8vw, 2rem);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+}
+
+.current-project-body > p {
+  max-width: 780px;
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+
+/* Connections to the research agenda */
+
+.current-project-connections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.4rem;
+  margin-top: 1.25rem;
+}
+
+.current-project-connection {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.connection-label {
+  color: var(--muted);
+  font-size: 0.57rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+}
+
+.research-axis-tag {
+  display: inline-block;
+  padding: 0.32rem 0.58rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: 0.64rem;
+  font-weight: 650;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.research-axis-tag.axis-human {
+  color: #3157d5;
+}
+
+.research-axis-tag.axis-consent {
+  color: #c86435;
+}
+
+.research-axis-tag.axis-ai {
+  color: #b53e4b;
+}
+
+.research-axis-tag:hover,
+.research-axis-tag:focus {
+  color: var(--ink);
+}
+
+
+/* Mobile */
+
+@media (max-width: 720px) {
+  .current-research {
+    margin: 3.8rem 0;
+  }
+
+  .current-research-header {
+    margin-bottom: 2rem;
+  }
+
+  .current-research-project {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.9rem 0 2.1rem;
+  }
+
+  .current-project-side {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .current-project-status {
+    text-align: right;
+  }
+
+  .current-project-body h3 {
+    font-size: 1.55rem;
+  }
+
+  .current-project-connections {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.7rem;
+  }
+}
+/* =========================================================
+   RESEARCH INTRO
+   ========================================================= */
+
+.research-intro {
+  padding: clamp(3.5rem, 7vw, 7rem) 0 clamp(4rem, 8vw, 7rem);
+}
+
+.research-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(480px, 1.1fr);
+  gap: clamp(4rem, 8vw, 8rem);
+  align-items: end;
+}
+
+.research-intro-copy .page-title {
+  max-width: 700px;
+  margin: 0 0 2rem;
+  font-size: clamp(4rem, 7vw, 7.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+}
+
+.research-intro-lead {
+  max-width: 650px;
+  margin: 0;
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  line-height: 1.55;
+}
+
+.research-intro-why {
+  max-width: 650px;
+  margin: 1.5rem 0 0;
+  color: var(--muted, #60676b);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+
+/* HCI + cybersecurity diagram */
+
+.research-intersection {
+  border-top: 1px solid var(--line, #d6d7d2);
+  border-bottom: 1px solid var(--line, #d6d7d2);
+  padding: 1.5rem 0 0;
+}
+
+.intersection-label {
+  margin: 0 0 2.5rem;
+  color: var(--accent, #21665d);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.intersection-fields {
+  display: grid;
+  grid-template-columns: 1fr 70px 1fr;
+  align-items: center;
+}
+
+.intersection-field {
+  min-width: 0;
+}
+
+.field-number {
+  display: block;
+  margin-bottom: 0.8rem;
+  color: var(--accent, #21665d);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.intersection-field h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.5rem, 2.6vw, 2.3rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.intersection-field p {
+  margin: 0;
+  color: var(--muted, #60676b);
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.intersection-field-right {
+  text-align: right;
+}
+
+.intersection-connector {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.intersection-connector span {
+  position: relative;
+  display: block;
+  width: 42px;
+  height: 1px;
+  background: var(--accent, #21665d);
+}
+
+.intersection-connector span::before,
+.intersection-connector span::after {
+  position: absolute;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  border-top: 1px solid var(--accent, #21665d);
+  border-right: 1px solid var(--accent, #21665d);
+  content: "";
+}
+
+.intersection-connector span::before {
+  left: 0;
+  transform: translateY(-50%) rotate(-135deg);
+}
+
+.intersection-connector span::after {
+  right: 0;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.intersection-result {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background: var(--accent, #21665d);
+  color: #ffffff;
+  text-align: center;
+}
+
+.intersection-result span {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.intersection-result p {
+  max-width: 500px;
+  margin: 0 auto;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+/* =========================================================
+   RESEARCH INTRO
+   ========================================================= */
+
+.research-intro {
+  width: 100%;
+  padding: 3.25rem 0 5rem;
+}
+
+.research-title {
+  margin: 0 0 1.4rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(2.9rem, 4.5vw, 4.5rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.research-lead {
+  max-width: 850px;
+  margin: 0;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text, #25292d);
+}
+
+
+/* HCI and cybersecurity lens */
+
+.research-lens {
+  width: 100%;
+  margin-top: 3rem;
+  border-top: 1px solid #d4d3cf;
+  border-bottom: 1px solid #d4d3cf;
+}
+
+.research-lens-axis {
+  display: grid;
+  grid-template-columns: max-content 1fr max-content 1fr max-content;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #d4d3cf;
+  font-family: "Libre Franklin", Arial, sans-serif;
+}
+
+.research-lens-axis span {
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #666b6e;
+}
+
+.research-lens-axis strong {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  text-align: center;
+  color: #25292d;
+}
+
+.research-lens-axis i {
+  display: block;
+  height: 1px;
+  background: #b9b8b4;
+}
+
+
+/* Three research dimensions */
+
+.research-lens-dimensions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.research-dimension {
+  min-height: 190px;
+  padding: 1.75rem;
+  border-right: 1px solid rgba(60, 60, 60, 0.12);
+}
+
+.research-dimension:last-child {
+  border-right: 0;
+}
+
+.dimension-human {
+  background: #edf1f3;
+}
+
+.dimension-interface {
+  background: #f3eee7;
+}
+
+.dimension-system {
+  background: #f0edf1;
+}
+
+.research-dimension span {
+  display: block;
+  margin-bottom: 1.4rem;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  color: #65696c;
+}
+
+.research-dimension h2 {
+  margin: 0 0 0.65rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.4rem, 2vw, 1.8rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.research-dimension p {
+  max-width: 300px;
+  margin: 0;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: #555b5f;
+}
+
+
+/* Why it matters and AI-safety lens */
+
+
+/* Responsive */
+
+@media (max-width: 800px) {
+  .research-lens-axis {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+
+  .research-lens-axis i {
+    display: none;
+  }
+
+  .research-lens-axis strong {
+    text-align: left;
+  }
+
+  .research-lens-dimensions {
+    grid-template-columns: 1fr;
+  }
+
+  .research-dimension {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid rgba(60, 60, 60, 0.12);
+  }
+
+  .research-dimension:last-child {
+    border-bottom: 0;
+  }
+
+  /* Current research lens */
+
+.research-focus-statement {
+  position: relative;
+  width: 100%;
+  margin-top: 2.75rem;
+  padding: 1.75rem 0 0;
+  border-top: 1px solid #d4d3cf;
+}
+
+.research-focus-statement::before {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 80px;
+  height: 3px;
+  background: #9a8293;
+  content: "";
+}
+
+.research-focus-statement p {
+  max-width: 960px;
+  margin: 0;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  font-weight: 400;
+  line-height: 1.72;
+  color: var(--text, #25292d);
+}
+
+.research-focus-statement strong {
+  font-weight: 650;
+}
+}
+
+/* =========================================================
+   FINAL RESEARCH INTRO
+   ========================================================= */
+
+.research-intro {
+  width: 100%;
+  padding: 3.25rem 0 5rem;
+}
+
+.research-title {
+  margin: 0 0 1.4rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(2.9rem, 4.5vw, 4.5rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.research-lead {
+  max-width: 900px;
+  margin: 0;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: clamp(1.02rem, 1.4vw, 1.2rem);
+  font-weight: 400;
+  line-height: 1.72;
+  color: var(--text, #25292d);
+}
+
+.research-lead strong {
+  font-weight: 650;
+}
+
+
+/* Entire concept diagram */
+
+.research-lens {
+  width: 100%;
+  margin-top: 3rem;
+  border-top: 1px solid #d4d3cf;
+  border-bottom: 1px solid #d4d3cf;
+}
+
+
+/* HCI and cybersecurity axis */
+
+.research-lens-axis {
+  display: grid;
+  grid-template-columns: max-content 1fr max-content 1fr max-content;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid #d4d3cf;
+  font-family: "Libre Franklin", Arial, sans-serif;
+}
+
+.research-lens-axis span {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #666b6e;
+}
+
+.research-lens-axis strong {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.12rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+  color: #25292d;
+}
+
+.research-lens-axis i {
+  display: block;
+  height: 1px;
+  background: #b9b8b4;
+}
+
+
+/* Three dimensions */
+
+.research-lens-dimensions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+}
+
+.research-dimension {
+  min-height: 180px;
+  padding: 1.65rem;
+  border-right: 1px solid rgba(60, 60, 60, 0.12);
+}
+
+.research-dimension:last-child {
+  border-right: 0;
+}
+
+.dimension-human {
+  background: #edf1f3;
+}
+
+.dimension-interface {
+  background: #f3eee7;
+}
+
+.dimension-system {
+  background: #f0edf1;
+}
+
+.dimension-label {
+  display: block;
+  margin-bottom: 1.2rem;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #65696c;
+}
+
+.research-dimension h2 {
+  margin: 0 0 0.6rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.4rem, 2vw, 1.8rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: #25292d;
+}
+
+.research-dimension p {
+  max-width: 310px;
+  margin: 0;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.87rem;
+  font-weight: 400;
+  line-height: 1.65;
+  color: #555b5f;
+}
+
+
+/* AI-safety direction attached to the diagram */
+
+.research-lens-statement {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 2rem;
+  align-items: baseline;
+  width: 100%;
+  padding: 1.4rem 1.65rem;
+  border-top: 1px solid #d4d3cf;
+  background: #f7f6f2;
+}
+
+.research-direction-label {
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  color: #686b6d;
+}
+
+.research-lens-statement p {
+  max-width: 820px;
+  margin: 0;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.91rem;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--text, #25292d);
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 800px) {
+  .research-lens-axis {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+
+  .research-lens-axis i {
+    display: none;
+  }
+
+  .research-lens-axis strong {
+    text-align: left;
+  }
+
+  .research-lens-dimensions {
+    grid-template-columns: 1fr;
+  }
+
+  .research-dimension {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid rgba(60, 60, 60, 0.12);
+  }
+
+  .research-dimension:last-child {
+    border-bottom: 0;
+  }
+
+  .research-lens-statement {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+    padding: 1.4rem;
+  }
+}
+
+/* =========================================================
+   COMPACT RESEARCH PAGE
+   ========================================================= */
+
+/* Intro */
+
+.research-intro {
+  width: 100%;
+  padding: 2.5rem 0 3.75rem;
+}
+
+.research-title {
+  margin: 0 0 1.6rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(2.6rem, 4vw, 3.8rem);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+}
+
+.research-intro-copy {
+  max-width: 920px;
+  font-family: "Libre Franklin", Arial, sans-serif;
+}
+
+.research-intro-copy p {
+  max-width: 880px;
+  margin: 0 0 0.9rem;
+  font-size: 0.96rem;
+  font-weight: 400;
+  line-height: 1.72;
+  color: var(--text, #25292d);
+}
+
+.research-intro-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.research-intro-copy .research-intro-opening {
+  max-width: 900px;
+  margin-bottom: 1rem;
+  font-size: 1.08rem;
+  line-height: 1.68;
+}
+
+.research-intro-opening strong {
+  font-weight: 650;
+}
+
+
+/* Compact interdisciplinary framework */
+
+.research-framework {
+  width: 100%;
+  margin-top: 2.4rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #d8d7d3;
+}
+
+.research-framework-label {
+  margin: 0 0 1rem;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #6b6e70;
+}
+
+.research-framework-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.research-framework-item {
+  min-height: 125px;
+  padding: 1.2rem 1.3rem;
+  background: #faf9f6;
+  border: 1px solid #e2e0da;
+  border-top-width: 3px;
+}
+
+.framework-people {
+  border-top-color: #8199a5;
+}
+
+.framework-interfaces {
+  border-top-color: #bd9668;
+}
+
+.framework-systems {
+  border-top-color: #998598;
+}
+
+.research-framework-item span {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.61rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  color: #666a6d;
+}
+
+.research-framework-item h2 {
+  margin: 0 0 0.35rem;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #25292d;
+}
+
+.research-framework-item p {
+  max-width: 260px;
+  margin: 0;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: #62676a;
+}
+
+
+/* Recent research spacing */
+
+.research-intro + .recent-ai-work {
+  margin-top: 0;
+  padding-top: 3.75rem;
+}
+
+.recent-ai-heading {
+  margin-bottom: 2rem;
+}
+
+.recent-ai-heading h2,
+.research-areas-intro h2 {
+  margin: 0.4rem 0 0.8rem;
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  line-height: 1.08;
+}
+
+.recent-ai-heading > p:last-child,
+.research-areas-intro > p:last-child {
+  max-width: 720px;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.recent-work-item {
+  padding: 1.7rem 0;
+}
+
+.recent-work-copy h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+.recent-work-copy p {
+  margin: 0;
+  font-size: 0.91rem;
+  line-height: 1.65;
+}
+
+
+/* Research themes spacing */
+
+.research-areas-intro {
+  margin-top: 4.5rem;
+  padding-top: 3.5rem;
+  border-top: 1px solid #d8d7d3;
+}
+
+.agenda-detail {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.agenda-detail-number {
+  font-size: clamp(2.6rem, 4vw, 4rem);
+  line-height: 0.9;
+}
+
+.agenda-detail-copy > h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  line-height: 1.08;
+}
+
+.agenda-question {
+  margin-bottom: 1.25rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.agenda-detail-copy > p:not(.agenda-question) {
+  font-size: 0.95rem;
+  line-height: 1.72;
+}
+
+.agenda-figure {
+  max-width: 720px;
+  margin: 2.4rem auto;
+}
+
+.agenda-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+/* Mobile */
+
+@media (max-width: 760px) {
+  .research-intro {
+    padding: 2rem 0 3rem;
+  }
+
+  .research-title {
+    font-size: clamp(2.5rem, 12vw, 3.4rem);
+  }
+
+  .research-framework-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .research-framework-item {
+    min-height: 0;
+  }
+
+  .research-areas-intro {
+    margin-top: 3.5rem;
+    padding-top: 2.75rem;
+  }
+
+  .agenda-detail {
+    padding-top: 3.25rem;
+    padding-bottom: 3.25rem;
+  }
+}
+/* =========================================================
+   FIX RESEARCH THEMES AND AREA NUMBERS
+   ========================================================= */
+
+/* Research Themes introduction */
+
+.research-areas-intro {
+  width: 100%;
+  max-width: none;
+  margin: 4rem 0 0 !important;
+  padding: 2.5rem 0 1.75rem !important;
+  border-top: 1px solid #d8d7d3;
+}
+
+.research-areas-intro .eyebrow {
+  margin: 0 0 0.6rem !important;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.62rem !important;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.research-areas-intro h2 {
+  margin: 0 0 0.65rem !important;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.8rem, 2.5vw, 2.25rem) !important;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.research-areas-intro > p:last-child {
+  max-width: 720px;
+  margin: 0 !important;
+  font-family: "Libre Franklin", Arial, sans-serif;
+  font-size: 0.9rem !important;
+  line-height: 1.65;
+  color: #61666a;
+}
+
+
+/* Individual research areas */
+
+.agenda-detail {
+  display: grid !important;
+  grid-template-columns: 54px minmax(0, 1fr) !important;
+  gap: clamp(1.5rem, 3vw, 2.75rem) !important;
+  align-items: start;
+  padding: 3.5rem 0 !important;
+  border-top: 1px solid #deddd8;
+}
+
+
+/* Smaller 01–04 numbers */
+
+.agenda-detail-number {
+  display: block !important;
+  margin: 0 !important;
+  padding-top: 0.3rem;
+  font-family: "Libre Franklin", Arial, sans-serif !important;
+  font-size: 1.35rem !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  letter-spacing: -0.035em !important;
+  color: #777b7d !important;
+}
+
+.agenda-detail-number::after {
+  display: block;
+  width: 26px;
+  height: 1px;
+  margin-top: 0.8rem;
+  background: #b8b6b0;
+  content: "";
+}
+
+
+/* Research area typography */
+
+.agenda-detail-copy {
+  min-width: 0;
+}
+
+.agenda-detail-copy > h2 {
+  margin: 0 0 0.9rem !important;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(1.9rem, 2.8vw, 2.45rem) !important;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.agenda-question {
+  max-width: 780px;
+  margin: 0 0 1.25rem !important;
+  font-size: 1.02rem !important;
+  line-height: 1.6 !important;
+}
+
+.agenda-detail-copy > p:not(.agenda-question) {
+  max-width: 780px;
+  margin: 0 0 1rem;
+  font-size: 0.93rem !important;
+  line-height: 1.7 !important;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .research-areas-intro {
+    margin-top: 3.25rem !important;
+    padding-top: 2.25rem !important;
+  }
+
+  .agenda-detail {
+    grid-template-columns: 38px minmax(0, 1fr) !important;
+    gap: 1rem !important;
+    padding: 2.75rem 0 !important;
+  }
+
+  .agenda-detail-number {
+    font-size: 1.1rem !important;
+  }
+
+  .agenda-detail-number::after {
+    width: 20px;
+  }
+
+  .agenda-detail-copy > h2 {
+    font-size: 1.85rem !important;
+  }
+}
+
+.publication-page h1 {
+  font-family: "Newsreader", Georgia, serif !important;
+  font-weight: 500 !important;
 }
